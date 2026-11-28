@@ -1,6 +1,6 @@
 # YMH219-ChatApp
 
-TCP tabanlı istemci-sunucu sohbet uygulaması. Aynı çözüm içinde `ChatServer`, `ChatClient` ve ortak `ChatCommon` projeleri vardır. Aynı bilgisayarda (`127.0.0.1`) veya yerel ağda çalışır
+TCP tabanlı istemci-sunucu sohbet uygulaması. Aynı çözüm içinde `ChatServer`, `ChatClient` ve ortak `ChatCommon` projeleri vardır. Aynı bilgisayarda (`127.0.0.1`) veya yerel ağda çalışır.
 
 **Öğrenci:** Sıla Ağgül  
 **Öğrenci No:** 250541020  
